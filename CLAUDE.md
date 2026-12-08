@@ -67,7 +67,8 @@ Applied by `patch.sh` to the manylinux submodule. Key transformations:
 - Image registry: `quay.io/pypa/` → `ghcr.io/karellen/`
 - Deploy login: quay.io → ghcr.io with `$GITHUB_TOKEN`
 - Adds shared CPython build support (build-cpython.sh, finalize-one.sh,
-  manylinux-interpreters.py, run_tests.sh)
+  manylinux-interpreters.py, run_tests.sh), and keeps `finalize.sh` from picking
+  a `-shared` prefix as the tool Python
 - Adds `patchelf` to runtime packages
 - Adds `epel-release` to manylinux2014 repos
 
